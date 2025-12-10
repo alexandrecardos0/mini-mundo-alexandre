@@ -55,6 +55,7 @@ MySQL Workbench
 
 
 Como executar os scripts
+
 1️⃣ Subir o banco MySQL via Docker
 docker run --name mysql-minimundo \
   -e MYSQL_ROOT_PASSWORD=senha123 \
